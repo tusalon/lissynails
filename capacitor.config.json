@@ -1,0 +1,12 @@
+{
+  "appId": "com.tusalon.lissynails",
+  "appName": "Lissy_nails",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
